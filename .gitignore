@@ -1,0 +1,21 @@
+# Playwright dependencies
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# Generated reports (keep latest via git if needed)
+reports/screenshots/
+reports/exhaust-manifold-validation-*.html
+
+# Environment
+.env
+.env.local
+
+# Build
+dist/
+
+# OS
+.DS_Store
+Thumbs.db

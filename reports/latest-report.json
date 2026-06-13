@@ -1,0 +1,61 @@
+{
+  "title": "Exhaust Manifold Cracking Issue - Validation Report",
+  "generatedAt": "2026-06-13T03:23:15.954Z",
+  "projectUrl": "https://psbu-pps-dashboard-dev-7018564609060221.1.azure.databricksapps.com/00057/step-0",
+  "summary": {
+    "total": 5,
+    "passed": 0,
+    "failed": 1,
+    "warnings": 0
+  },
+  "checks": [
+    {
+      "id": "auth-01",
+      "category": "Authentication",
+      "description": "Microsoft Entra ID session available",
+      "expected": "Authenticated session",
+      "actual": "Login page displayed — run npm run test:auth first",
+      "status": "FAIL",
+      "details": "Click \"Continue with Microsoft Entra ID\" in headed browser to save session"
+    },
+    {
+      "id": "ref-baseline-01",
+      "category": "Reference Baseline",
+      "description": "Issue: 6323177 Exhaust Manifold cracks",
+      "expected": "Documented in PPS",
+      "actual": "PA482-36774 → location D failures",
+      "status": "INFO"
+    },
+    {
+      "id": "ref-baseline-02",
+      "category": "Reference Baseline",
+      "description": "MTTF from Summary of Failures",
+      "expected": "6635 hours",
+      "actual": "6635",
+      "status": "INFO"
+    },
+    {
+      "id": "ref-baseline-03",
+      "category": "Reference Baseline",
+      "description": "Fail code",
+      "expected": "IEEM",
+      "actual": "IEEM",
+      "status": "INFO"
+    },
+    {
+      "id": "ref-baseline-04",
+      "category": "Reference Baseline",
+      "description": "Field investigation status",
+      "expected": "Tracked",
+      "actual": "Complete: N",
+      "status": "INFO"
+    }
+  ],
+  "screenshots": [
+    "reports\\screenshots\\login-required.png"
+  ],
+  "extractedContent": {
+    "Auth Status": "Login required. Run: npm run test:auth",
+    "Reference Data": "{\n  \"project\": {\n    \"id\": \"00057\",\n    \"name\": \"Exhaust Manifold to cracking\",\n    \"step\": 0,\n    \"stepLabel\": \"Escalate\"\n  },\n  \"summaryOfFailures\": {\n    \"title\": \"QSK60 T4 6323177 Exhaust Manifold Cracks\",\n    \"products\": \"QSK60 CM2350 T4 Single Stage\",\n    \"markets\": \"Mining\",\n    \"regions\": [\n      \"Southern Chile\",\n      \"Nevada\",\n      \"United States\",\n      \"Kevitsa Finland\"\n    ],\n    \"mttf\": 6635,\n    \"failCode\": \"IEEM\",\n    \"tlh\": 6,\n    \"rph\": 2.67,\n    \"cpe\": 25.6,\n    \"historicalPits\": \"PA482-36774\",\n    \"normalFieldRepair\": \"Fix as fail with new Exhaust Manifold\",\n    \"investigationDaysOpen\": 20,\n    \"fieldInvestigationComplete\": \"N\",\n    \"failCodeAddressedPercent\": 100,\n    \"pits\": \"QK526-44817\",\n    \"ips\": \"170\",\n    \"source\": \"Regional Escalation/ Fix Effectiveness\",\n    \"projectLeader\": \"Ralph Cooper-Hobbs\",\n    \"date\": \"19/08/2025\"\n  },\n  \"failureDetails\": {\n    \"partNumber\": \"6323177\",\n    \"previousPartNumber\": \"3651060\",\n    \"failureLocation\": \"location D\",\n    \"previousFailureLocation\": \"location B\",\n    \"symptom\": \"exhaust gas leak\",\n    \"affectedSites\": [\n      \"Mante Verde\",\n      \"Elko\",\n      \"Boldien\",\n      \"Kevitsa\"\n    ],\n    \"engineModel\": \"QSK60 CM2350 K118\",\n    \"fleetSize\": 44,\n    \"application\": \"Komatsu 830E trucks\",\n    \"previousPpsFailures\": 55,\n    \"previousPpsWarrantyCost\": 104189,\n    \"previousPpsLabourHours\": 80,\n    \"previousPpsMttf\": 10446\n  },\n  \"sixKeyQuestions\": {\n    \"q1_keywords\": [\n      \"6323177\",\n      \"Exhaust Manifold\",\n      \"QSK60\"\n    ],\n    \"q2_keywords\": [\n      \"exhaust gas leak\",\n      \"crack\",\n      \"Komatsu\",\n      \"830E\"\n    ],\n    \"q3_keywords\": [\n      \"Mining\",\n      \"Chile\",\n      \"Nevada\",\n      \"Finland\",\n      \"Mante Verde\",\n      \"Elko\"\n    ],\n    \"q4_keywords\": [\n      \"customer\",\n      \"service\",\n      \"report\",\n      \"warranty\"\n    ],\n    \"q5_keywords\": [\n      \"MTTF\",\n      \"6635\",\n      \"IEEM\",\n      \"RPH\",\n      \"CPE\"\n    ],\n    \"q6_keywords\": [\n      \"PA482-36774\",\n      \"3651060\",\n      \"location D\",\n      \"location B\"\n    ]\n  },\n  \"coachFeedback\": {\n    \"minConfidence\": 80,\n    \"expectedSuggestions\": [\n      \"QSK60 CM2350 K118\",\n      \"44\",\n      \"6635\",\n      \"MTTF\"\n    ]\n  }\n}"
+  }
+}

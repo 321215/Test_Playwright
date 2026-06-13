@@ -1,0 +1,61 @@
+{
+  "project": {
+    "id": "00057",
+    "name": "Exhaust Manifold to cracking",
+    "step": 0,
+    "stepLabel": "Escalate"
+  },
+  "summaryOfFailures": {
+    "title": "QSK60 T4 6323177 Exhaust Manifold Cracks",
+    "products": "QSK60 CM2350 T4 Single Stage",
+    "markets": "Mining",
+    "regions": ["Southern Chile", "Nevada", "United States", "Kevitsa Finland"],
+    "mttf": 6635,
+    "failCode": "IEEM",
+    "tlh": 6,
+    "rph": 2.67,
+    "cpe": 25.6,
+    "historicalPits": "PA482-36774",
+    "normalFieldRepair": "Fix as fail with new Exhaust Manifold",
+    "investigationDaysOpen": 20,
+    "fieldInvestigationComplete": "N",
+    "failCodeAddressedPercent": 100,
+    "pits": "QK526-44817",
+    "ips": "170",
+    "source": "Regional Escalation/ Fix Effectiveness",
+    "projectLeader": "Ralph Cooper-Hobbs",
+    "date": "19/08/2025"
+  },
+  "failureDetails": {
+    "partNumber": "6323177",
+    "previousPartNumber": "3651060",
+    "failureLocation": "location D",
+    "previousFailureLocation": "location B",
+    "symptom": "exhaust gas leak",
+    "affectedSites": ["Mante Verde", "Elko", "Boldien", "Kevitsa"],
+    "engineModel": "QSK60 CM2350 K118",
+    "fleetSize": 44,
+    "application": "Komatsu 830E trucks",
+    "previousPpsFailures": 55,
+    "previousPpsWarrantyCost": 104189,
+    "previousPpsLabourHours": 80,
+    "previousPpsMttf": 10446
+  },
+  "sixKeyQuestions": {
+    "q1_keywords": ["6323177", "Exhaust Manifold", "QSK60"],
+    "q2_keywords": ["exhaust gas leak", "crack", "Komatsu", "830E"],
+    "q3_keywords": ["Mining", "Chile", "Nevada", "Finland", "Mante Verde", "Elko"],
+    "q4_keywords": ["customer", "service", "report", "warranty"],
+    "q5_keywords": ["MTTF", "6635", "IEEM", "RPH", "CPE"],
+    "q6_keywords": ["PA482-36774", "3651060", "location D", "location B"]
+  },
+  "coachFeedback": {
+    "minConfidence": 80,
+    "expectedSuggestions": [
+      "QSK60 CM2350 K118",
+      "44",
+      "6635",
+      "MTTF"
+    ]
+  }
+}

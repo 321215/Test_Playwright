@@ -1,0 +1,17 @@
+{
+  "name": "pps-exhaust-manifold-automation",
+  "version": "1.0.0",
+  "description": "Playwright UI automation to validate Exhaust Manifold cracking issue in Problem Solving Hub",
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:auth": "playwright test --project=setup --headed",
+    "test:report": "playwright test --project=chromium && node scripts/open-report.js",
+    "report": "node scripts/open-report.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.0"
+  }
+}

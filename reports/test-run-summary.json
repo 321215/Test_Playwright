@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-06-13T03:23:24.416Z",
+  "status": "passed",
+  "duration": 75407.55699999999,
+  "tests": [
+    {
+      "title": "Validate Step 0 Six Key Questions against reference failure data and build report",
+      "status": "passed",
+      "duration": 72938
+    }
+  ],
+  "reportLinks": {
+    "html": "reports\\latest-report.html",
+    "json": "reports\\latest-report.json"
+  }
+}

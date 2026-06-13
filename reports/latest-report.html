@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Exhaust Manifold Cracking Issue - Validation Report</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; background: #f8fafc; color: #1e293b; padding: 2rem; }
+    .header { background: linear-gradient(135deg, #b91c1c, #dc2626); color: white; padding: 2rem; border-radius: 12px; margin-bottom: 2rem; }
+    .header h1 { font-size: 1.75rem; margin-bottom: 0.5rem; }
+    .header .meta { opacity: 0.9; font-size: 0.9rem; }
+    .overall { display: inline-block; padding: 0.5rem 1.5rem; border-radius: 8px; font-weight: 700; font-size: 1.25rem; margin-top: 1rem; background: #ef4444; }
+    .summary { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 2rem; }
+    .card { background: white; border-radius: 10px; padding: 1.25rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); text-align: center; }
+    .card .num { font-size: 2rem; font-weight: 700; }
+    .card.pass .num { color: #22c55e; }
+    .card.fail .num { color: #ef4444; }
+    .card.warn .num { color: #f59e0b; }
+    .card.total .num { color: #3b82f6; }
+    table { width: 100%; border-collapse: collapse; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 2rem; }
+    th { background: #1e293b; color: white; padding: 0.75rem 1rem; text-align: left; font-size: 0.85rem; }
+    td { padding: 0.75rem 1rem; border-bottom: 1px solid #e2e8f0; font-size: 0.85rem; vertical-align: top; }
+    tr:hover td { background: #f1f5f9; }
+    .badge { color: white; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem; font-weight: 600; }
+    .details { color: #64748b; font-size: 0.8rem; max-width: 200px; }
+    .section { margin-bottom: 2rem; }
+    .section h2 { font-size: 1.25rem; margin-bottom: 1rem; color: #b91c1c; border-bottom: 2px solid #fecaca; padding-bottom: 0.5rem; }
+    .extracted { background: white; border-radius: 8px; padding: 1rem; margin-bottom: 1rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+    .extracted h4 { color: #b91c1c; margin-bottom: 0.5rem; }
+    .extracted pre { white-space: pre-wrap; font-size: 0.85rem; color: #334155; max-height: 300px; overflow-y: auto; }
+    .screenshots { display: flex; flex-wrap: wrap; gap: 1rem; }
+    .screenshot { background: white; border-radius: 8px; padding: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+    .screenshot img { max-width: 400px; border-radius: 4px; }
+    .screenshot p { font-size: 0.75rem; color: #64748b; margin-top: 0.25rem; }
+    a { color: #dc2626; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Exhaust Manifold Cracking Issue - Validation Report</h1>
+    <div class="meta">
+      Generated: 13/6/2026, 8:53:15 am<br/>
+      URL: <a href="https://psbu-pps-dashboard-dev-7018564609060221.1.azure.databricksapps.com/00057/step-0" style="color:#fecaca">https://psbu-pps-dashboard-dev-7018564609060221.1.azure.databricksapps.com/00057/step-0</a>
+    </div>
+    <div class="overall">Overall: FAIL</div>
+  </div>
+
+  <div class="summary">
+    <div class="card total"><div class="num">5</div><div>Total Checks</div></div>
+    <div class="card pass"><div class="num">0</div><div>Passed</div></div>
+    <div class="card fail"><div class="num">1</div><div>Failed</div></div>
+    <div class="card warn"><div class="num">0</div><div>Warnings</div></div>
+  </div>
+
+  <div class="section">
+    <h2>Validation Results</h2>
+    <table>
+      <thead><tr><th>Status</th><th>Category</th><th>Check</th><th>Expected</th><th>Actual</th><th>Details</th></tr></thead>
+      <tbody>
+      <tr>
+        <td><span class="badge" style="background:#ef4444">FAIL</span></td>
+        <td>Authentication</td>
+        <td>Microsoft Entra ID session available</td>
+        <td>Authenticated session</td>
+        <td>Login page displayed — run npm run test:auth first</td>
+        <td class="details">Click "Continue with Microsoft Entra ID" in headed browser to save session</td>
+      </tr>
+      <tr>
+        <td><span class="badge" style="background:#3b82f6">INFO</span></td>
+        <td>Reference Baseline</td>
+        <td>Issue: 6323177 Exhaust Manifold cracks</td>
+        <td>Documented in PPS</td>
+        <td>PA482-36774 → location D failures</td>
+        <td class="details">—</td>
+      </tr>
+      <tr>
+        <td><span class="badge" style="background:#3b82f6">INFO</span></td>
+        <td>Reference Baseline</td>
+        <td>MTTF from Summary of Failures</td>
+        <td>6635 hours</td>
+        <td>6635</td>
+        <td class="details">—</td>
+      </tr>
+      <tr>
+        <td><span class="badge" style="background:#3b82f6">INFO</span></td>
+        <td>Reference Baseline</td>
+        <td>Fail code</td>
+        <td>IEEM</td>
+        <td>IEEM</td>
+        <td class="details">—</td>
+      </tr>
+      <tr>
+        <td><span class="badge" style="background:#3b82f6">INFO</span></td>
+        <td>Reference Baseline</td>
+        <td>Field investigation status</td>
+        <td>Tracked</td>
+        <td>Complete: N</td>
+        <td class="details">—</td>
+      </tr></tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <h2>Extracted Content</h2>
+    <div class="extracted"><h4>Auth Status</h4><pre>Login required. Run: npm run test:auth</pre></div><div class="extracted"><h4>Reference Data</h4><pre>{
+  &quot;project&quot;: {
+    &quot;id&quot;: &quot;00057&quot;,
+    &quot;name&quot;: &quot;Exhaust Manifold to cracking&quot;,
+    &quot;step&quot;: 0,
+    &quot;stepLabel&quot;: &quot;Escalate&quot;
+  },
+  &quot;summaryOfFailures&quot;: {
+    &quot;title&quot;: &quot;QSK60 T4 6323177 Exhaust Manifold Cracks&quot;,
+    &quot;products&quot;: &quot;QSK60 CM2350 T4 Single Stage&quot;,
+    &quot;markets&quot;: &quot;Mining&quot;,
+    &quot;regions&quot;: [
+      &quot;Southern Chile&quot;,
+      &quot;Nevada&quot;,
+      &quot;United States&quot;,
+      &quot;Kevitsa Finland&quot;
+    ],
+    &quot;mttf&quot;: 6635,
+    &quot;failCode&quot;: &quot;IEEM&quot;,
+    &quot;tlh&quot;: 6,
+    &quot;rph&quot;: 2.67,
+    &quot;cpe&quot;: 25.6,
+    &quot;historicalPits&quot;: &quot;PA482-36774&quot;,
+    &quot;normalFieldRepair&quot;: &quot;Fix as fail with new Exhaust Manifold&quot;,
+    &quot;investigationDaysOpen&quot;: 20,
+    &quot;fieldInvestigationComplete&quot;: &quot;N&quot;,
+    &quot;failCodeAddressedPercent&quot;: 100,
+    &quot;pits&quot;: &quot;QK526-44817&quot;,
+    &quot;ips&quot;: &quot;170&quot;,
+    &quot;source&quot;: &quot;Regional Escalation/ Fix Effectiveness&quot;,
+    &quot;projectLeader&quot;: &quot;Ralph Cooper-Hobbs&quot;,
+    &quot;date&quot;: &quot;19/08/2025&quot;
+  },
+  &quot;failureDetails&quot;: {
+    &quot;partNumber&quot;: &quot;6323177&quot;,
+    &quot;previousPartNumber&quot;: &quot;3651060&quot;,
+    &quot;failureLocation&quot;: &quot;location D&quot;,
+    &quot;previousFailureLocation&quot;: &quot;location B&quot;,
+    &quot;symptom&quot;: &quot;exhaust gas leak&quot;,
+    &quot;affectedSites&quot;: [
+      &quot;Mante Verde&quot;,
+      &quot;Elko&quot;,
+      &quot;Boldien&quot;,
+      &quot;Kevitsa&quot;
+    ],
+    &quot;engineModel&quot;: &quot;QSK60 CM2350 K118&quot;,
+    &quot;fleetSize&quot;: 44,
+    &quot;application&quot;: &quot;Komatsu 830E trucks&quot;,
+    &quot;previousPpsFailures&quot;: 55,
+    &quot;previousPpsWarrantyCost&quot;: 104189,
+    &quot;previousPpsLabourHours&quot;: 80,
+    &quot;previousPpsMttf&quot;: 10446
+  },
+  &quot;sixKeyQuestions&quot;: {
+    &quot;q1_keywords&quot;: [
+      &quot;6323177&quot;,
+      &quot;Exhaust Manifold&quot;,
+      &quot;QSK60&quot;
+    ],
+    &quot;q2_keywords&quot;: [
+      &quot;exhaust gas leak&quot;,
+      &quot;crack&quot;,
+      &quot;Komatsu&quot;,
+      &quot;830E&quot;
+    ],
+    &quot;q3_keywords&quot;: [
+      &quot;Mining&quot;,
+      &quot;Chile&quot;,
+      &quot;Nevada&quot;,
+      &quot;Finland&quot;,
+      &quot;Mante Verde&quot;,
+      &quot;Elko&quot;
+    ],
+    &quot;q4_keywords&quot;: [
+      &quot;customer&quot;,
+      &quot;service&quot;,
+      &quot;report&quot;,
+      &quot;warranty&quot;
+    ],
+    &quot;q5_keywords&quot;: [
+      &quot;MTTF&quot;,
+      &quot;6635&quot;,
+      &quot;IEEM&quot;,
+      &quot;RPH&quot;,
+      &quot;CPE&quot;
+    ],
+    &quot;q6_keywords&quot;: [
+      &quot;PA482-36774&quot;,
+      &quot;3651060&quot;,
+      &quot;location D&quot;,
+      &quot;location B&quot;
+    ]
+  },
+  &quot;coachFeedback&quot;: {
+    &quot;minConfidence&quot;: 80,
+    &quot;expectedSuggestions&quot;: [
+      &quot;QSK60 CM2350 K118&quot;,
+      &quot;44&quot;,
+      &quot;6635&quot;,
+      &quot;MTTF&quot;
+    ]
+  }
+}</pre></div>
+  </div>
+
+  <div class="section">
+    <h2>Screenshots</h2>
+    <div class="screenshots"><div class="screenshot"><img src="login-required.png" alt="screenshot"/><p>login-required.png</p></div></div>
+  </div>
+</body>
+</html>
