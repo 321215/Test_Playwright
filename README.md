@@ -1,4 +1,4 @@
-# KPIT-Cimmunus — Exhaust Manifold Cracking UI Automation
+# JS — Exhaust Manifold Cracking UI Automation
 
 Playwright UI automation for validating the **QSK60 T4 6323177 Exhaust Manifold Cracking** issue in the Cummins **Problem Solving Hub** (PPS Dashboard). The test compares Step 0 (Escalate) content against reference data from the Summary of Failures PDF and generates an HTML/JSON validation report.
 
